@@ -1,16 +1,16 @@
-## Hi there 👋
+# FinefitDev
 
-<!--
-**finefitdev/finefitdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm FinefitDev, a game developer and modder working on Roblox systems, Terraria mods, Godot projects, and lightweight creator tools.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Terraria / tModLoader mods
+- Roblox RPG systems
+- Godot environment and survival game experiments
+- Streamer tools and utilities
+
+## Links
+
+- Website: https://finefit.dev
+- GitHub: https://github.com/finefitdev
+- Contact: hello@finefit.dev
